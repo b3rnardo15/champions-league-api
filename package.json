@@ -1,0 +1,19 @@
+{
+  "name": "champions-league-api",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": ["champions-league", "ucl", "express", "node", "api"],
+  "author": "b3rnardo_15",
+  "license": "MIT",
+  "description": "API completa da Champions League com Node.js e Express",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "zod": "^4.3.6"
+  }
+}
